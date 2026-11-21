@@ -1,0 +1,322 @@
+[
+  {
+    "id": "doubletake",
+    "short": "Double-Take",
+    "badge": "Preprint",
+    "title": "Double-Take: Improving Capacity, Binding, and Selectivity In Long-Context Within Bidirectional Memory",
+    "authors": [
+      "Vakul Raghavan",
+      "Utkarsh Grover",
+      "Mingyang Mao",
+      "Chengwen Wang",
+      "Xiaomin Lin"
+    ],
+    "venue": "arXiv preprint, 2026.",
+    "url": "https://arxiv.org/abs/2610.13073",
+    "category": "preprint",
+    "arxiv_submission": {
+      "date": "2026-10-09T06:31:57Z",
+      "basis": "Original arXiv submission",
+      "source": "https://arxiv.org/abs/2610.13073"
+    },
+    "publication_date": {
+      "date": "2026-10-09",
+      "basis": "Original arXiv posting",
+      "source": "https://arxiv.org/abs/2610.13073"
+    },
+    "metadata_source": "https://arxiv.org/abs/2610.13073"
+  },
+  {
+    "id": "oracle",
+    "short": "ORACLE",
+    "badge": "Preprint",
+    "title": "ORACLE: Optimizer-Relative Alignment for Constrained LEarning",
+    "authors": [
+      "Utkarsh Grover",
+      "Wyatt Mackey",
+      "Kaixun Hua",
+      "J. Morris Chang",
+      "Xiaomin Lin"
+    ],
+    "venue": "arXiv preprint, 2026.",
+    "url": "https://arxiv.org/abs/2610.09040",
+    "category": "preprint",
+    "arxiv_submission": {
+      "date": "2026-10-06T19:41:51Z",
+      "basis": "Original arXiv submission",
+      "source": "https://arxiv.org/abs/2610.09040"
+    },
+    "publication_date": {
+      "date": "2026-10-06",
+      "basis": "Original arXiv posting",
+      "source": "https://arxiv.org/abs/2610.09040"
+    },
+    "metadata_source": "https://arxiv.org/abs/2610.09040"
+  },
+  {
+    "id": "depict",
+    "short": "DePICT",
+    "badge": "Preprint",
+    "title": "DePICT: Decision-Preserving Interface for Constrained Downstream Tasks",
+    "authors": [
+      "Utkarsh Grover",
+      "Ravi Ranjan",
+      "Agoritsa Polyzou",
+      "Wyatt T. Mackey",
+      "J. Morris Chang",
+      "Leonardo Bobadilla",
+      "Xiaomin Lin"
+    ],
+    "venue": "arXiv preprint, 2026.",
+    "url": "https://arxiv.org/abs/2610.03945",
+    "category": "preprint",
+    "arxiv_submission": {
+      "date": "2026-10-02T19:00:11Z",
+      "basis": "Original arXiv submission",
+      "source": "https://arxiv.org/abs/2610.03945"
+    },
+    "publication_date": {
+      "date": "2026-10-02",
+      "basis": "Original arXiv posting",
+      "source": "https://arxiv.org/abs/2610.03945"
+    },
+    "metadata_source": "https://arxiv.org/abs/2610.03945"
+  },
+  {
+    "id": "listening",
+    "short": "Listening",
+    "badge": "Interspeech",
+    "title": "Listening with Attention: Entropy-Guided Explainability for Transformer-Based Audio Models",
+    "authors": [
+      "Ravi Ranjan",
+      "Utkarsh Grover",
+      "Xiaomin Lin",
+      "Agoritsa Polyzou"
+    ],
+    "venue": "Interspeech 2026.",
+    "url": "https://www.isca-archive.org/interspeech_2026/index.html",
+    "preprint": "https://arxiv.org/abs/2606.14647",
+    "category": "conference",
+    "publication_date": {
+      "date": "2026-09",
+      "basis": "Interspeech 2026 proceedings",
+      "source": "https://www.isca-archive.org/interspeech_2026/index.html"
+    },
+    "published_authors": [
+      "Ravi Kumar",
+      "Utkarsh Grover",
+      "Xiaomin Lin",
+      "Agoritsa Polyzou"
+    ],
+    "arxiv_submission": {
+      "date": "2026-06-12T17:08:42Z",
+      "basis": "Original arXiv submission",
+      "source": "https://arxiv.org/abs/2606.14647"
+    },
+    "metadata_source": "https://arxiv.org/abs/2606.14647"
+  },
+  {
+    "id": "fambench",
+    "short": "FAM-Bench",
+    "badge": "Preprint",
+    "title": "FAM-Bench: Benchmarking Condition-Aware Food-as-Medicine Reasoning in Vision-Language Models",
+    "authors": [
+      "Mingyang Mao",
+      "Bhargav Rishi Medisetti",
+      "Utkarsh Grover",
+      "Tanvir Ibrahim",
+      "Wenyan Li",
+      "Tingting Zhang",
+      "Xiaomin Lin"
+    ],
+    "venue": "arXiv preprint, 2026.",
+    "url": "https://arxiv.org/abs/2605.31410",
+    "category": "preprint",
+    "publication_date": {
+      "date": "2026-05-29",
+      "basis": "Original arXiv posting",
+      "source": "https://arxiv.org/abs/2605.31410"
+    },
+    "arxiv_submission": {
+      "date": "2026-05-29T15:13:53Z",
+      "basis": "Original arXiv submission",
+      "source": "https://arxiv.org/abs/2605.31410"
+    },
+    "metadata_source": "https://arxiv.org/abs/2605.31410"
+  },
+  {
+    "id": "persa",
+    "short": "PERSA",
+    "badge": "BEA",
+    "title": "PERSA: Reinforcement Learning for Professor-Style Personalized Feedback with LLMs",
+    "authors": [
+      "Ravi Ranjan",
+      "Utkarsh Grover",
+      "Xiaomin Lin",
+      "Agoritsa Polyzou"
+    ],
+    "venue": "21st Workshop on Innovative Use of NLP for Building Educational Applications (BEA 2026), pp. 529–545.",
+    "url": "https://aclanthology.org/2026.bea-1.37/",
+    "pdf": "https://aclanthology.org/2026.bea-1.37.pdf",
+    "category": "conference",
+    "publication_date": {
+      "date": "2026-07",
+      "basis": "ACL proceedings month",
+      "source": "https://aclanthology.org/2026.bea-1.37/"
+    },
+    "published_authors": [
+      "Ravi Kumar",
+      "Utkarsh Grover",
+      "Xiaomin Lin",
+      "Agoritsa Polyzou"
+    ],
+    "preprint": "https://arxiv.org/abs/2605.01123",
+    "arxiv_submission": {
+      "date": "2026-05-01T21:49:20Z",
+      "basis": "Original arXiv submission",
+      "source": "https://arxiv.org/abs/2605.01123"
+    },
+    "metadata_source": "https://arxiv.org/abs/2605.01123"
+  },
+  {
+    "id": "gdrift",
+    "short": "G-Drift MIA",
+    "badge": "ICPR",
+    "title": "G-Drift MIA: Membership Inference via Gradient-Induced Feature Drift in LLMs",
+    "authors": [
+      "Ravi Ranjan",
+      "Utkarsh Grover",
+      "Xiaomin Lin",
+      "Agoritsa Polyzou"
+    ],
+    "venue": "International Conference on Pattern Recognition (ICPR 2026), pp. 359–374.",
+    "url": "https://link.springer.com/chapter/10.1007/978-3-032-31663-9_24",
+    "preprint": "https://arxiv.org/abs/2604.00419",
+    "category": "conference",
+    "publication_date": {
+      "date": "2026-08-03",
+      "basis": "Publisher first-online date",
+      "source": "https://link.springer.com/chapter/10.1007/978-3-032-31663-9_24"
+    },
+    "arxiv_submission": {
+      "date": "2026-04-01T03:01:27Z",
+      "basis": "Original arXiv submission",
+      "source": "https://arxiv.org/abs/2604.00419"
+    },
+    "metadata_source": "https://arxiv.org/abs/2604.00419"
+  },
+  {
+    "id": "catrag",
+    "short": "CatRAG",
+    "badge": "IJCNN",
+    "title": "CatRAG: Functor-Guided Structural Debiasing with Retrieval Augmentation for Fair LLMs",
+    "authors": [
+      "Ravi Ranjan",
+      "Utkarsh Grover",
+      "Mayur Akewar",
+      "Xiaomin Lin",
+      "Agoritsa Polyzou"
+    ],
+    "venue": "International Joint Conference on Neural Networks (IJCNN 2026).",
+    "url": "https://ieeexplore.ieee.org/abstract/document/11729268",
+    "preprint": "https://arxiv.org/abs/2603.21524",
+    "category": "conference",
+    "publication_date": {
+      "date": "2026-06",
+      "basis": "IJCNN 2026 proceedings month",
+      "source": "https://ieeexplore.ieee.org/abstract/document/11729268"
+    },
+    "arxiv_submission": {
+      "date": "2026-03-23T03:33:13Z",
+      "basis": "Original arXiv submission",
+      "source": "https://arxiv.org/abs/2603.21524"
+    },
+    "metadata_source": "https://arxiv.org/abs/2603.21524"
+  },
+  {
+    "id": "embodied",
+    "short": "Embodied AI",
+    "badge": "Preprint",
+    "title": "Embodied Foundation Models at the Edge: A Survey of Deployment Constraints and Mitigation Strategies",
+    "authors": [
+      "Utkarsh Grover",
+      "Ravi Ranjan",
+      "Mingyang Mao",
+      "Trung Tien Dong",
+      "Satvik Praveen",
+      "Zhenqi Wu",
+      "J. Morris Chang",
+      "Tinoosh Mohsenin",
+      "Yi Sheng",
+      "Agoritsa Polyzou",
+      "Eiman Kanjo",
+      "Xiaomin Lin"
+    ],
+    "venue": "arXiv preprint, 2026.",
+    "url": "https://arxiv.org/abs/2603.16952",
+    "category": "preprint",
+    "publication_date": {
+      "date": "2026-03-16",
+      "basis": "Original arXiv posting",
+      "source": "https://arxiv.org/abs/2603.16952"
+    },
+    "arxiv_submission": {
+      "date": "2026-03-16T21:27:03Z",
+      "basis": "Original arXiv submission",
+      "source": "https://arxiv.org/abs/2603.16952"
+    },
+    "metadata_source": "https://arxiv.org/abs/2603.16952"
+  },
+  {
+    "id": "razor",
+    "short": "RAZOR",
+    "badge": "CVPR Findings",
+    "title": "RAZOR: Ratio-Aware Layer Editing for Targeted Unlearning in Vision Transformers and Diffusion Models",
+    "authors": [
+      "Ravi Ranjan",
+      "Utkarsh Grover",
+      "Xiaomin Lin",
+      "Agoritsa Polyzou"
+    ],
+    "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition Findings, 2026, pp. 7998–8008.",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Ranjan_RAZOR_Ratio-Aware_Layer_Editing_for_Targeted_Unlearning_in_Vision_Transformers_CVPRF_2026_paper.html",
+    "preprint": "https://arxiv.org/abs/2603.14819",
+    "category": "conference",
+    "publication_date": {
+      "date": "2026-06",
+      "basis": "CVPR Findings proceedings month",
+      "source": "https://openaccess.thecvf.com/content/CVPR2026F/html/Ranjan_RAZOR_Ratio-Aware_Layer_Editing_for_Targeted_Unlearning_in_Vision_Transformers_CVPRF_2026_paper.html"
+    },
+    "arxiv_submission": {
+      "date": "2026-03-16T04:47:37Z",
+      "basis": "Original arXiv submission",
+      "source": "https://arxiv.org/abs/2603.14819"
+    },
+    "metadata_source": "https://arxiv.org/abs/2603.14819"
+  },
+  {
+    "id": "position",
+    "short": "Fair LLMs",
+    "badge": "Preprint",
+    "title": "Position: LLMs Must Use Functor-Based and RAG-Driven Bias Mitigation for Fairness",
+    "authors": [
+      "Ravi Ranjan",
+      "Utkarsh Grover",
+      "Agorista Polyzou"
+    ],
+    "venue": "arXiv position paper, 2026.",
+    "url": "https://arxiv.org/abs/2603.07368",
+    "category": "preprint",
+    "publication_date": {
+      "date": "2026-03-07",
+      "basis": "Original arXiv posting",
+      "source": "https://arxiv.org/abs/2603.07368"
+    },
+    "arxiv_submission": {
+      "date": "2026-03-07T22:40:44Z",
+      "basis": "Original arXiv submission",
+      "source": "https://arxiv.org/abs/2603.07368"
+    },
+    "metadata_source": "https://arxiv.org/abs/2603.07368"
+  }
+]
