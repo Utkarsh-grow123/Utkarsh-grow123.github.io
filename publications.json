@@ -2,7 +2,7 @@
   {
     "id": "doubletake",
     "short": "Double-Take",
-    "badge": "Preprint",
+    "badge": "ICLR",
     "title": "Double-Take: Improving Capacity, Binding, and Selectivity In Long-Context Within Bidirectional Memory",
     "authors": [
       "Vakul Raghavan",
@@ -11,9 +11,9 @@
       "Chengwen Wang",
       "Xiaomin Lin"
     ],
-    "venue": "arXiv preprint, 2026.",
+    "venue": "International Conference on Learning Representations (ICLR), 2027.",
     "url": "https://arxiv.org/abs/2610.13073",
-    "category": "preprint",
+    "category": "conference",
     "arxiv_submission": {
       "date": "2026-10-09T06:31:57Z",
       "basis": "Original arXiv submission",
@@ -24,7 +24,10 @@
       "basis": "Original arXiv posting",
       "source": "https://arxiv.org/abs/2610.13073"
     },
-    "metadata_source": "https://arxiv.org/abs/2610.13073"
+    "metadata_source": "https://arxiv.org/abs/2610.13073",
+    "summary": "Improves memory for long sequences using iterative updates, cross-position binding, and selective retention, with evaluations of associative recall and genomic sequence modelling.",
+    "summary_source": "https://arxiv.org/abs/2610.13073",
+    "acceptance_date": "2026-12-16"
   },
   {
     "id": "oracle",
@@ -51,12 +54,14 @@
       "basis": "Original arXiv posting",
       "source": "https://arxiv.org/abs/2610.09040"
     },
-    "metadata_source": "https://arxiv.org/abs/2610.09040"
+    "metadata_source": "https://arxiv.org/abs/2610.09040",
+    "summary": "Aligns optimiser updates with learning constraints after momentum and preconditioning, using bounded corrections that are validated before being applied to model parameters.",
+    "summary_source": "https://arxiv.org/abs/2610.09040"
   },
   {
     "id": "depict",
     "short": "DePICT",
-    "badge": "Preprint",
+    "badge": "ICLR",
     "title": "DePICT: Decision-Preserving Interface for Constrained Downstream Tasks",
     "authors": [
       "Utkarsh Grover",
@@ -67,9 +72,9 @@
       "Leonardo Bobadilla",
       "Xiaomin Lin"
     ],
-    "venue": "arXiv preprint, 2026.",
+    "venue": "International Conference on Learning Representations (ICLR), 2027.",
     "url": "https://arxiv.org/abs/2610.03945",
-    "category": "preprint",
+    "category": "conference",
     "arxiv_submission": {
       "date": "2026-10-02T19:00:11Z",
       "basis": "Original arXiv submission",
@@ -80,7 +85,10 @@
       "basis": "Original arXiv posting",
       "source": "https://arxiv.org/abs/2610.03945"
     },
-    "metadata_source": "https://arxiv.org/abs/2610.03945"
+    "metadata_source": "https://arxiv.org/abs/2610.03945",
+    "summary": "Identifies inputs that influence constrained optimal decisions, using solution sensitivities to construct compact interfaces and reduce unnecessary information passed to downstream learning systems.",
+    "summary_source": "https://arxiv.org/abs/2610.03945",
+    "acceptance_date": "2026-12-16"
   },
   {
     "id": "listening",
@@ -94,7 +102,7 @@
       "Agoritsa Polyzou"
     ],
     "venue": "Interspeech 2026.",
-    "url": "https://www.isca-archive.org/interspeech_2026/index.html",
+    "url": "https://www.isca-archive.org/interspeech_2026/kumar26_interspeech.html",
     "preprint": "https://arxiv.org/abs/2606.14647",
     "category": "conference",
     "publication_date": {
@@ -113,7 +121,10 @@
       "basis": "Original arXiv submission",
       "source": "https://arxiv.org/abs/2606.14647"
     },
-    "metadata_source": "https://arxiv.org/abs/2606.14647"
+    "metadata_source": "https://arxiv.org/abs/2606.14647",
+    "summary": "Introduces LEAF-X, an explanation framework combining entropy-guided attention and attention rollout to link recognised speech tokens to supporting audio frames in transformer models.",
+    "summary_source": "https://arxiv.org/abs/2606.14647",
+    "pdf": "https://www.isca-archive.org/interspeech_2026/kumar26_interspeech.pdf"
   },
   {
     "id": "fambench",

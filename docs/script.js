@@ -1,52 +1,56 @@
-'use strict';
-const menuButton = document.querySelector('.menu-toggle');
-const navigation = document.querySelector('.nav-links');
-const navigationLinks = [...document.querySelectorAll('.nav-links a[href^="#"]')];
-function closeMenu() {
-  navigation.classList.remove('open');
-  menuButton.setAttribute('aria-expanded', 'false');
-}
-menuButton.addEventListener('click', () => {
-  const expanded = menuButton.getAttribute('aria-expanded') === 'true';
-  navigation.classList.toggle('open', !expanded);
-  menuButton.setAttribute('aria-expanded', String(!expanded));
-});
-navigation.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
-document.addEventListener('keydown', event => {
-  if (event.key === 'Escape' && navigation.classList.contains('open')) {
-    closeMenu(); menuButton.focus();
+(function initializePortfolio() {
+  'use strict';
+  const root = document.getElementById('ug-portfolio');
+  if (!root) return;
+  const menuButton = root.querySelector('.ug-menu-toggle');
+  const navigation = root.querySelector('.ug-nav-links');
+  const sectionLinks = Array.from(navigation.querySelectorAll('a[href^="#"]'));
+  function closeMenu() {
+    navigation.classList.remove('ug-menu-open');
+    menuButton.setAttribute('aria-expanded', 'false');
   }
-});
-document.addEventListener('click', event => {
-  if (!event.target.closest('.topbar')) closeMenu();
-});
-window.matchMedia('(min-width: 831px)').addEventListener('change', closeMenu);
-const sections = [...document.querySelectorAll('.page-section')];
-let framePending = false;
-function updateActiveSection() {
-  let active = sections[0];
-  for (const section of sections) {
-    if (section.getBoundingClientRect().top <= 125) active = section;
-  }
-  if (window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 8) active = sections[sections.length - 1];
-  navigationLinks.forEach(link => {
-    const selected = link.hash === '#' + active.id;
-    link.classList.toggle('active', selected);
-    if (selected) link.setAttribute('aria-current', 'location');
-    else link.removeAttribute('aria-current');
+  menuButton.addEventListener('click', function () {
+    const open = menuButton.getAttribute('aria-expanded') !== 'true';
+    menuButton.setAttribute('aria-expanded', String(open));
+    navigation.classList.toggle('ug-menu-open', open);
   });
-  framePending = false;
-}
-window.addEventListener('scroll', () => {
-  if (!framePending) { window.requestAnimationFrame(updateActiveSection); framePending = true; }
-}, {passive:true});
-window.addEventListener('resize', updateActiveSection);
-updateActiveSection();
-const newsButton = document.querySelector('#news-toggle');
-const olderNews = document.querySelector('#older-news');
-if (newsButton && olderNews) newsButton.addEventListener('click', () => {
-  const expanded = newsButton.getAttribute('aria-expanded') === 'true';
-  olderNews.hidden = expanded;
-  newsButton.setAttribute('aria-expanded', String(!expanded));
-  newsButton.textContent = expanded ? 'Show more' : 'Show less';
-});
+  navigation.addEventListener('click', function (event) {
+    const link = event.target.closest('a');
+    if (!link) return;
+    closeMenu();
+    if (link.getAttribute('href').startsWith('#')) {
+      sectionLinks.forEach(function (item) { item.removeAttribute('aria-current'); });
+      link.setAttribute('aria-current', 'location');
+    }
+  });
+  root.addEventListener('keydown', function (event) {
+    if (event.key === 'Escape' && menuButton.getAttribute('aria-expanded') === 'true') {
+      closeMenu();
+      menuButton.focus();
+    }
+  });
+  root.querySelectorAll('[data-citation]').forEach(function (button) {
+    const target = root.querySelector('#' + button.getAttribute('data-citation'));
+    if (!target) return;
+    button.addEventListener('click', function () {
+      const open = button.getAttribute('aria-expanded') !== 'true';
+      button.setAttribute('aria-expanded', String(open));
+      target.hidden = !open;
+    });
+  });
+  if (!root.hasAttribute('data-inline-preview') && 'IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        sectionLinks.forEach(function (link) {
+          if (link.getAttribute('href') === '#' + entry.target.id) {
+            link.setAttribute('aria-current', 'location');
+          } else {
+            link.removeAttribute('aria-current');
+          }
+        });
+      });
+    }, { rootMargin: '-10% 0px -65% 0px', threshold: 0 });
+    root.querySelectorAll('main > section').forEach(function (section) { observer.observe(section); });
+  }
+})();
