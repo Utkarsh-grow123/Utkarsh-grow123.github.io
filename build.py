@@ -61,7 +61,11 @@ def main():
     papers = json.loads((ROOT / "publications.json").read_text())
     papers.sort(key=lambda p: p["arxiv_submission"]["date"], reverse=True)
     template = (ROOT / "site-template.html").read_text()
+    # Ship the markup, styles and controls in one response so cached files
+    # from a previous design cannot override the current layout.
     replacements = {
+        "{{PORTFOLIO_CSS}}": (DOCS / "styles.css").read_text().rstrip(),
+        "{{PORTFOLIO_JS}}": (DOCS / "script.js").read_text().rstrip(),
         "<!-- RECENT_PUBLICATIONS -->": "\n".join(paper_entry(p, True) for p in papers[:4]),
         "<!-- OLDER_PUBLICATIONS -->": "\n".join(paper_entry(p) for p in papers[4:]),
         "{{OLDER_COUNT}}": str(len(papers) - 4),
